@@ -262,7 +262,7 @@ print(f"Best Model: {best_model['model']} (Accuracy: {best_model['acc']:.3f})")
 ## 📞 Contact
 
 - GitHub: Abdul Mussavir (https://github.com/mussaussie)
-- Email: your.email@example.com
+- Email: mussaussie@gmail.com
 - LinkedIn: ((https://www.linkedin.com/in/abdul-mussavir/))
 
 ---
